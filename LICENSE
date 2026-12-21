@@ -1,0 +1,224 @@
+Metust++ Permissive License
+Version 1.0
+
+Copyright (c) [YEAR] [COPYRIGHT HOLDER]
+
+1. INTRODUCTION
+
+The Metust++ Permissive License (MPL) is a permissive open-source
+software license designed to allow broad use, modification, and
+distribution of software while preserving attribution and providing
+an explicit grant of patent rights.
+
+2. DEFINITIONS
+
+"License" refers to the Metust++ Permissive License, Version 1.0.
+
+"Licensor" refers to the copyright holder or entity granting the
+permissions under this License.
+
+"Licensee" refers to any individual or legal entity exercising
+permissions granted by this License.
+
+"Software" refers to the software distributed under this License,
+including its source code, object code, documentation, and associated
+materials.
+
+"Contribution" refers to any original work, modification, addition,
+or other material intentionally submitted to the Software by its
+copyright owner or an authorized individual.
+
+"Contributor" refers to the Licensor or any individual or entity
+whose Contribution has been incorporated into the Software.
+
+"Patent Claims" refers to patent claims owned or controlled by a
+Contributor that are necessarily infringed by that Contributor's
+Contribution alone or by the combination of that Contribution with
+the Software to which it was submitted.
+
+3. GRANT OF COPYRIGHT PERMISSION
+
+Subject to the conditions of this License, each Licensor hereby
+grants the Licensee a perpetual, worldwide, non-exclusive,
+no-charge, royalty-free, irrevocable copyright license to:
+
+- Use the Software for any purpose.
+- Copy and reproduce the Software.
+- Modify, adapt, and create derivative works of the Software.
+- Distribute original or modified copies of the Software.
+- Publicly display, publicly perform, and otherwise communicate
+  the Software.
+- Sublicense the Software and its derivative works.
+- Incorporate the Software into other software, including
+  proprietary and commercial products.
+
+4. GRANT OF PATENT RIGHTS
+
+Subject to the terms and conditions of this License, each Contributor
+hereby grants the Licensee a perpetual, worldwide, non-exclusive,
+no-charge, royalty-free, irrevocable (except as stated in Section 5)
+patent license to make, have made, use, offer to sell, sell, import,
+and otherwise transfer the Software.
+
+This patent license applies only to Patent Claims that the
+Contributor has the right to license and that are necessarily
+infringed by the Contributor's Contribution alone or by the
+combination of that Contribution with the Software to which it
+was submitted.
+
+No patent license is granted for claims that are not necessarily
+infringed by the Contributor's Contribution or such combination.
+
+5. PATENT LITIGATION TERMINATION
+
+If a Licensee initiates patent litigation against any Contributor
+or any other individual or entity, alleging that the Software or
+a Contribution incorporated into the Software constitutes direct
+or contributory patent infringement, then any patent licenses
+granted to that Licensee under this License shall terminate as
+of the date such litigation is initiated.
+
+This termination applies only to the patent rights granted under
+Section 4 and does not automatically terminate the copyright
+permissions granted under Section 3.
+
+6. PERSONAL, EDUCATIONAL, AND RESEARCH USE
+
+The Software may be freely used for personal, educational,
+academic, experimental, and research purposes.
+
+No additional permission, payment, or authorization is required
+for these uses, provided that the requirements of this License
+are followed.
+
+7. COMMERCIAL USE
+
+The Software may be used in commercial environments and incorporated
+into commercial products and services.
+
+The Licensee may sell products or services that include, depend
+on, or are derived from the Software.
+
+The Licensee is not required to disclose the source code of
+proprietary applications that incorporate the Software, provided
+that the redistribution requirements of this License are satisfied.
+
+8. MODIFICATION AND DERIVATIVE WORKS
+
+The Licensee may modify, adapt, translate, extend, or otherwise
+change the Software.
+
+Derivative works may be distributed under different licensing
+terms, including proprietary terms, provided that the portions
+of the original Software remain subject to the applicable
+requirements of this License.
+
+The License does not require modifications or derivative works
+to be distributed under the same License.
+
+9. REDISTRIBUTION REQUIREMENTS
+
+When redistributing the Software or substantial portions of it,
+in source or binary form, the Licensee must:
+
+- Include a copy of this License.
+- Preserve existing copyright notices.
+- Preserve applicable attribution notices.
+- Clearly identify substantial modifications when distributing
+  modified source code, where reasonably practicable.
+
+These requirements apply to redistribution of the Software itself
+and do not require disclosure of the source code of independent
+software that merely uses or links to the Software.
+
+10. SUBLICENSING AND COMPATIBILITY
+
+The Licensee may sublicense the Software and distribute it as
+part of larger works under different terms.
+
+However, sublicensing does not remove the obligations imposed
+by this License on copies or portions of the original Software.
+
+11. COPYRIGHT AND ATTRIBUTION
+
+The Software and its original components remain the intellectual
+property of their respective copyright holders.
+
+Nothing in this License transfers ownership of the Software or
+its copyrights to the Licensee.
+
+12. THIRD-PARTY SOFTWARE
+
+The Software may include or depend on third-party software,
+libraries, assets, or other components.
+
+Such components remain subject to their respective licenses.
+This License does not replace, override, or modify the licensing
+terms of third-party materials.
+
+13. WARRANTY DISCLAIMER
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE,
+AND NON-INFRINGEMENT.
+
+THE AUTHORS, CONTRIBUTORS, AND COPYRIGHT HOLDERS SHALL NOT BE
+RESPONSIBLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.
+
+14. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL ANY COPYRIGHT HOLDER, CONTRIBUTOR, OR OTHER
+PARTY WHO MODIFIES OR DISTRIBUTES THE SOFTWARE BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF
+DATA, PROFITS, BUSINESS INTERRUPTION, OR OTHER COMMERCIAL
+DAMAGES OR LOSSES, ARISING FROM THE USE OR INABILITY TO USE
+THE SOFTWARE.
+
+15. MAINTENANCE AND SUPPORT
+
+No Contributor is obligated to provide maintenance, updates,
+technical support, bug fixes, or other services for the Software.
+
+Any such services may be provided voluntarily and independently
+of this License.
+
+16. TERMINATION
+
+If the Licensee fails to comply with the terms and conditions
+of this License, the permissions granted under this License
+shall terminate automatically.
+
+Permissions may be reinstated if the violation is corrected
+within a reasonable period after the Licensee becomes aware
+of the violation.
+
+Termination does not affect permissions already granted to
+recipients who remain in compliance with this License.
+
+17. APPLICABLE LAW
+
+This License does not designate a specific governing law or
+jurisdiction. Any applicable legal requirements shall be
+determined in accordance with the relevant laws and regulations.
+
+18. ENTIRE AGREEMENT
+
+This License constitutes the complete agreement concerning
+the use, reproduction, modification, and distribution of
+the Software under its terms.
+
+No additional restrictions may be imposed on the exercise
+of the rights granted by this License, except where required
+by applicable law or expressly agreed to by the relevant parties.
+
+19. ACCEPTANCE
+
+By using, copying, modifying, or distributing the Software,
+the Licensee acknowledges that they have read and understood
+this License and agree to comply with its terms.
+
+END OF TERMS AND CONDITIONS
